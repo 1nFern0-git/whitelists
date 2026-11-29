@@ -6,3 +6,4 @@ checks/
 AGENTS.md
 .mcp.json
 __pycache__/
+windows-tools/
